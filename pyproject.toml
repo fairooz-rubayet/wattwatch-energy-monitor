@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wattwatch"
+version = "0.1.0"
+description = "WattWatch: smart energy monitoring with simulated sensor data, SQLite history, anomaly detection, JSON API, CSV export and a live dashboard"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "jayemabu-spec" }]
+keywords = ["energy-monitoring", "power", "sqlite", "dashboard", "mqtt", "simulation"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+mqtt = ["paho-mqtt>=1.6"]
+
+[project.scripts]
+wattwatch = "wattwatch.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/jayemabu-spec/wattwatch-energy-monitor"
+Repository = "https://github.com/jayemabu-spec/wattwatch-energy-monitor"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
