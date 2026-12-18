@@ -9,7 +9,7 @@ description = "WattWatch: smart energy monitoring with simulated sensor data, SQ
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
-authors = [{ name = "jayemabu-spec" }]
+authors = [{ name = "fairooz-rubayet" }]
 keywords = ["energy-monitoring", "power", "sqlite", "dashboard", "mqtt", "simulation"]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -28,8 +28,8 @@ mqtt = ["paho-mqtt>=1.6"]
 wattwatch = "wattwatch.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/jayemabu-spec/wattwatch-energy-monitor"
-Repository = "https://github.com/jayemabu-spec/wattwatch-energy-monitor"
+Homepage = "https://github.com/fairooz-rubayet/wattwatch-energy-monitor"
+Repository = "https://github.com/fairooz-rubayet/wattwatch-energy-monitor"
 
 [tool.setuptools.packages.find]
 where = ["src"]
